@@ -1,0 +1,16 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Sky Flutter",
+  "orientation": "portrait",
+  "scope": "/SkyFlutter-/",
+  "short_name": "Sky Flutter",
+  "start_url": "/SkyFlutter-/",
+  "theme_color": "#ffffff",
+  "id": "/SkyFlutter-/",
+  "description": "A fun flying arcade game.",
+  "categories": [
+    "games"
+  ]
+}
